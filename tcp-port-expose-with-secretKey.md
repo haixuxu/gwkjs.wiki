@@ -2,12 +2,12 @@
 
 > connect default server
 
-## install 
+1. install 
 
 ```bash
 npm install -g gwk
 ```
-## start stcp local peer
+2. start stcp local peer
 
 > stcp01.json
 
@@ -36,7 +36,7 @@ tunnel list:
 stcp01          ok: stcp_left_kk12k321l3213 <=> tcp://127.0.0.1:22
 ```
 
-## start stcp bind peer
+3. start stcp bind peer
 
 > stcp02.json
 
@@ -64,7 +64,7 @@ tunnel list:
 stcp02          ok: stcp_right_kk12k321l3213 <=> tcp://127.0.0.1:2222 LISTEN
 ```
 
-## test bind peer port
+4. test bind peer port
 
 ```sh
 sh root@127.0.0.1 -p 2222
