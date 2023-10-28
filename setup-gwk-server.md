@@ -22,7 +22,7 @@ pm2 start gwkd --name gwkapp --  -c server.json
 
 4. config nginx proxy_pass to gwk
 
-```conf
+```nginx
 server{
   listen  80;
   server_name  *.gank.75cos.com gank.75cos.com;
